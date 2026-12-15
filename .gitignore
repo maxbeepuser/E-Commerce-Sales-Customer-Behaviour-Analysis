@@ -3,3 +3,6 @@ __pycache__/
 rebuild.sqlite
 uci.zip
 *.sqlite-journal
+retail.sqlite
+retail.sqlite.zip
+Online Retail.xlsx

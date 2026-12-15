@@ -1,0 +1,9 @@
+period,kind,line_count,signed_gbp
+12 full months,sale,502695,9655544.63
+12 full months,credit,8356,-304597.42
+12 full months,other code,2870,-14743.17
+12 full months,nonpositive price or zero qty,2463,-22124.12
+Partial December,sale,25030,615489.98
+Partial December,credit,348,-174126.76
+Partial December,other code,93,-7695.21
+Partial December,nonpositive price or zero qty,54,0.0

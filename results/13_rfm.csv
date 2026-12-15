@@ -1,0 +1,6 @@
+segment,buyers,avg_days_since,avg_orders,avg_spend_gbp,gross_gbp
+Active high spend,670,17.1,13.1,7964.09,5335940.71
+Other repeat,1483,32.2,3.72,1100.83,1632536.46
+Lapsed repeat,589,173.9,3.03,1075.71,633590.29
+Older single order,1282,177.4,1.0,432.11,553958.66
+Recent single order,269,16.1,1.0,341.3,91810.1

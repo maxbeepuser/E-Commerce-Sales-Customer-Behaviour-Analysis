@@ -1,0 +1,11 @@
+test,exceptions,result
+UCI row count,0,PASS
+"Invoice ID, country or day conflicts",0,PASS
+Order count difference,0,PASS
+Sales difference in pence,0,PASS
+Complete months,0,PASS
+Out-of-window orders,0,PASS
+Misclassified signs,0,PASS
+Known spending difference in pence,0,PASS
+Repeat definition mismatch,0,PASS
+Buyer count difference,0,PASS
